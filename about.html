@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Restaurant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            color: #ff8c42;
+            text-align: center;
+            padding: 2rem 1rem;
+            border-bottom: 3px solid #ff8c42;
+        }
+        header h1 {
+            font-size: 2.5rem;
+        }
+        nav {
+            background-color: #0a0a0a;
+            text-align: center;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            border-bottom: 1px solid #ff8c42;
+        }
+        nav a {
+            color: #ff8c42;
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        nav a:hover {
+            color: #ffaa66;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .about-img {
+            width: 100%;
+            max-height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 1.5rem 0;
+            border: 2px solid #ff8c42;
+        }
+        h2 {
+            color: #ff8c42;
+            margin: 1.5rem 0 0.5rem 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: #1e1e1e;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(255,140,66,0.2);
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #ff8c42;
+            color: #0a0a0a;
+        }
+        td {
+            color: #ddd;
+        }
+        ul {
+            background: #1e1e1e;
+            padding: 1.5rem 2rem;
+            border-radius: 12px;
+            margin: 1rem 0;
+            box-shadow: 0 2px 8px rgba(255,140,66,0.1);
+            border: 1px solid #333;
+        }
+        li {
+            margin: 0.5rem 0;
+            margin-left: 1.5rem;
+            color: #ddd;
+        }
+        .my-video {
+        width: 100%;
+        max-height: 400px;
+        border-radius: 15px;
+        margin: 1.5rem 0;
+        border: 2px solid #ff8c42;
+        background-color: #000;
+        }
+
+        .video-caption {
+        text-align: center;
+        margin-top: -0.8rem;
+        margin-bottom: 1.5rem;
+        color: #ff8c42;
+        font-size: 0.9rem;
+        }
+             
+        footer {
+            background-color: #0a0a0a;
+            color: #888;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            border-top: 1px solid #ff8c42;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>About Us</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="container">
+        <img src="checkin.jpg" alt="Coffee Shop" class="about-img">
+        
+        <h2>Our Story</h2>
+        <p>We started in 2020 with a simple mission: to serve the best food in town. What began as a small café has grown into a beloved community spot where friends meet, ideas flow, and every plate of food is made with passion.</p>
+        <video class="my-video" controls autoplay muted loop>
+        <source src="v.mp4" type="video/mp4">
+        </video>
+        <div class="video-caption"> Watch our story</div> 
+        
+        <h2>Price List</h2>
+        <table>
+            <tr>
+                <th>food</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>pizza</td>
+                <td>$3</td>
+            </tr>
+            <tr>
+                <td>pasta</td>
+                <td>$4</td>
+            </tr>
+            <tr>
+                <td>burger</td>
+                <td>$4.5</td>
+            </tr>
+            <tr>
+                <td>meet</td>
+                <td>$3.5</td>
+            </tr>
+        </table>
+        
+        <h2>Why Choose Us</h2>
+        <ul>
+            <li>100% Afgani food</li>
+            <li>Fresh ingredients daily</li>
+            <li>Fast service</li>
+            <li>Friendly baristas</li>
+            <li>Cozy atmosphere</li>
+        </ul>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Restaurant - All Rights Reserved</p>
+    </footer>
+</body>
+</html>
