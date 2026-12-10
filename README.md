@@ -19,6 +19,12 @@ Features
 - Navigation menu
 - Basic page styling
 
+
+Author
+
+Razia Ishaqzai
+
+
 Project Screenshots
 
 "Restaurant Screenshot 1" (Screenshot%20(135).png)
@@ -29,6 +35,3 @@ Project Screenshots
 
 "Restaurant Screenshot 4" (Screenshot%20(138).png)
 
-Author
-
-Razia Ishaqzai
