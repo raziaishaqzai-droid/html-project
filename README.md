@@ -25,13 +25,9 @@ Author
 Razia Ishaqzai
 
 
-Project Screenshots
+## Project Screenshots
 
-Screenshot%20(135).png
-
-Screenshot%20(136).png
-
-Screenshot%20(137).png
-
-Screenshot%20(138).png
-
+![Restaurant 1](Screenshot%20(135).png)
+![Restaurant 2](Screenshot%20(136).png)
+![Restaurant 3](Screenshot%20(137).png)
+![Restaurant 4](Screenshot%20(138).png)
